@@ -1,5 +1,5 @@
 title: Faylen Liu · 刘飞扬的技术博客
-description: 软件工程专业技术博客，聚焦 iOS/Android 系统 App 开发、计算机视觉、消费电子和嵌入式软件
+description: 刘飞扬的个人技术笔记，记录软件项目、计算机视觉、相机调试和嵌入式原型。
 url: "https://sheeplhy.github.io"
 baseurl: ""
 lang: zh-CN
@@ -20,3 +20,5 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - scripts
+  - assets/images/isp-tuning/source-map.md
