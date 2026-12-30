@@ -1,46 +1,30 @@
-<p align="center">
-  <img src="./assets/images/faylen-liu-profile.jpg" width="132" alt="Faylen Liu 刘飞扬">
-</p>
+# 刘飞扬的技术博客
 
-<h1 align="center">Faylen Liu · 刘飞扬</h1>
+[网站](https://sheeplhy.github.io/) · [文章](https://sheeplhy.github.io/blog/) · [项目](https://sheeplhy.github.io/projects/)
 
-<p align="center">
-  <strong>App 开发 · AI 应用 · 计算机视觉 · 智能硬件</strong>
-</p>
+用 Jekyll 和 GitHub Pages 维护。内容是个人项目、图像调试和实习中的技术笔记。
 
-<p align="center">
-  <a href="https://sheeplhy.github.io/"><strong>个人网站</strong></a>
-  ·
-  <a href="https://sheeplhy.github.io/blog/"><strong>技术文章</strong></a>
-  ·
-  <a href="https://sheeplhy.github.io/projects/"><strong>项目实践</strong></a>
-  ·
-  <a href="mailto:15683337662@163.com"><strong>联系我</strong></a>
-</p>
+## 内容在哪里
 
-<p align="center"><strong>个人技术博客与项目作品集</strong></p>
+- `_posts/`：文章，旧链接通过各自的 permalink 保留。
+- `_data/profile.yml`：首页与项目目录共用的项目和经历。
+- `assets/images/isp-tuning/`：ISP 文章引用的原始截图，文件对应关系见目录中的 source-map.md。
+- `_layouts/`、`_includes/`：页面模板。
+- `assets/css/style.scss`、`assets/js/main.js`：样式、主题切换、文章搜索和目录。
 
-<h2 align="center">
-  <a href="https://sheeplhy.github.io/">https://sheeplhy.github.io/</a>
-</h2>
+## 本地运行
 
----
+安装 Ruby 与 Bundler 后：
 
-## 关于我
+```sh
+bundle install
+bundle exec jekyll serve
+```
 
-软件工程专业，关注移动应用、桌面软件与智能终端方向。喜欢从实际场景出发理解问题，并通过设计、开发、测试和复盘，把想法逐步转化为可以验证的软件功能。
+打开 http://127.0.0.1:4000 。运行环境说明见 [GitHub 的 Jekyll 本地测试文档](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll)。
 
-## 技术方向
+分支和 PR 会使用官方 GitHub Pages Jekyll 构建环境检查页面，再检查站内链接与图片。此工作流仅验证，不改变现有 Pages 发布设置。
 
-- **App 开发：** iOS / Android 应用、Windows 桌面程序、界面交互与系统能力接入
-- **计算机视觉：** Python、OpenCV、图像处理、数据预处理与视觉算法实践
-- **消费电子：** 智能眼镜、移动终端、Camera / ISP 与整机质量验证
-- **嵌入式软件：** ESP32-S3、传感器融合、软硬件联调与端侧功能原型
+## 写作
 
-## AI 能力
-
-持续学习 AI 辅助开发、多模态模型与视觉算法的实际应用，关注如何利用 AI 提升需求分析、代码实现、资料整理和测试验证的效率。同时重视结果校验、数据安全和能力边界，不把模型输出直接当作最终答案。
-
-## 产品思维
-
-重视用户需求、使用场景与技术实现之间的联系。习惯先拆解问题和核心目标，再完成方案设计、功能实现、可用性验证与迭代优化，并通过文档记录关键选择和问题闭环。
+优先保留具体输入、现象、代码、对照图和未完成项。效果截图与定量测试分别说明；没有记录的参数、指标和调试经历不补写成事实。

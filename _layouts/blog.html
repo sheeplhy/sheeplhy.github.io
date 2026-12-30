@@ -1,21 +1,10 @@
 ---
 layout: default
 ---
-<header class="page-hero shell">
-  <p class="kicker">PROJECT RECORDS</p>
-  <h1>{{ page.title }}</h1>
-  <p>{{ page.description }}</p>
-</header>
-<section class="shell blog-index">
-  {% for post in site.posts %}
-    <article class="blog-card">
-      <div class="blog-card-meta">
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
-        {% if post.categories.size > 0 %}<span>{{ post.categories | join: ' / ' }}</span>{% endif %}
-      </div>
-      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-      <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
-      <a class="text-link" href="{{ post.url | relative_url }}">阅读全文 →</a>
-    </article>
-  {% endfor %}
+<header class="page-hero shell"><p class="eyebrow">笔记归档</p><h1>{{ page.title }}</h1><p>{{ page.description }}</p></header>
+<section class="shell archive-section">
+  <form class="archive-search" role="search" hidden><label for="post-search">搜索文章</label><input type="search" id="post-search" placeholder="标题、关键词或技术名称" autocomplete="off"><span id="search-count" role="status" aria-live="polite"></span></form>
+  <div class="post-list">{% for post in site.posts %}
+    <article class="post-row archive-row" data-search="{{ post.title | append: ' ' | append: post.description | append: ' ' | append: post.categories | escape }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time><div><p class="archive-category">{{ post.categories | join: ' / ' }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.description | default: post.excerpt | strip_html | truncate: 150 }}</p></div></article>
+  {% endfor %}</div><p class="empty-state" id="search-empty" hidden>没有找到相关文章，试试其他关键词。</p>
 </section>

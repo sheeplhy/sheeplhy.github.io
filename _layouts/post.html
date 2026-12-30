@@ -2,14 +2,7 @@
 layout: default
 ---
 <article class="post shell">
-  <header class="post-header">
-    <a class="back-link" href="{{ '/blog/' | relative_url }}">← 返回文章</a>
-    <div class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y年%m月%d日' }}</time>
-      {% if page.categories.size > 0 %}<span>{{ page.categories | join: ' / ' }}</span>{% endif %}
-    </div>
-    <h1>{{ page.title }}</h1>
-    {% if page.description %}<p>{{ page.description }}</p>{% endif %}
-  </header>
-  <div class="prose post-content">{{ content }}</div>
+  <header class="post-header"><a class="back-link" href="{{ '/blog/' | relative_url }}">文章归档</a><div class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time><span>{{ page.categories | join: ' / ' }}</span>{% if page.last_modified_at %}<span>更新于 {{ page.last_modified_at | date: '%Y.%m.%d' }}</span>{% endif %}</div><h1>{{ page.title }}</h1>{% if page.description %}<p>{{ page.description }}</p>{% endif %}</header>
+  <div class="post-body"><aside class="post-sidebar" hidden><details class="post-toc" open><summary>本文目录</summary><nav aria-label="本文目录" id="post-toc"></nav></details></aside><div class="prose post-content" id="post-content">{{ content }}</div></div>
+  <footer class="post-end"><p>记录中的疏漏，欢迎通过<a href="mailto:{{ site.author.email }}">邮件</a>告诉我。</p><nav class="post-pagination" aria-label="相邻文章">{% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>上一篇</span>{{ page.previous.title }}</a>{% endif %}{% if page.next %}<a href="{{ page.next.url | relative_url }}"><span>下一篇</span>{{ page.next.title }}</a>{% endif %}</nav></footer>
 </article>
