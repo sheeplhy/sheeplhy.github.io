@@ -30,7 +30,7 @@ button{color:inherit}.shell{width:min(calc(100% - 64px),var(--shell));margin-inl
 .intro-lead{font-size:18px;color:var(--muted);margin:0;max-width:620px}
 .intro-links{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:30px;font-size:15px}
 .intro-links a:not(.button),.text-link,.back-link{color:var(--accent);text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--line)}
-.intro-primary{background:var(--accent);border-color:var(--accent)!important;color:#fff}.intro-primary:hover{color:#fff;background:#1d4d39}
+.button.intro-primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}.button.intro-primary:hover{background:var(--text);border-color:var(--text);color:var(--bg)}
 .intro-visual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.58fr);gap:0;align-items:end;min-width:0}
 .intro-photo{margin:0;min-width:0}.intro-photo img{display:block;width:100%;height:420px;object-fit:cover;object-position:50% 40%;border-radius:3px}
 .intro-photo figcaption{font-size:13px;margin-top:9px;color:var(--muted)}
@@ -124,8 +124,11 @@ button{color:inherit}.shell{width:min(calc(100% - 64px),var(--shell));margin-inl
   .prose .project-entry{grid-template-columns:88px minmax(0,1fr);gap:12px;padding-block:22px}.project-entry-image,.project-entry-type{width:88px;height:88px}.project-entry-type{font-size:12px;padding:8px}.project-entry-action{grid-column:2;justify-self:start}.project-entry-body strong{font-size:19px}.project-entry-summary{font-size:14px}
   .post-pagination{grid-template-columns:1fr;gap:22px}.footer-grid{align-items:start;flex-direction:column;gap:14px}.site-footer{padding-block:22px}
 }
+@media(max-width:540px){
+  .project-grid{grid-template-columns:1fr}.project-card-image,.project-card-type{height:180px}
+}
 @media(max-width:420px){
-  .intro-photo img{height:250px}.intro-project-photo img{height:120px}.intro-project-photo span{font-size:11px}.project-grid{grid-template-columns:1fr}.project-card-image,.project-card-type{height:180px}
+  .intro-photo img{height:250px}.intro-project-photo img{height:120px}.intro-project-photo span{font-size:11px}
   .nav-shell{flex-wrap:wrap;gap:8px;padding-block:14px}.site-nav{width:100%;justify-content:space-between;gap:12px}.site-nav>a{font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){

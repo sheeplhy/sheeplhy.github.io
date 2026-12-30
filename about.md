@@ -11,7 +11,7 @@ permalink: /about/
 
 ## 最近在做什么
 
-在雷鸟创新感知算法部实习，做过 Camera 场景测试、图像问题排查和虹膜分割实验。工作之外继续维护桌面工具，也把早期的人脸考勤和嵌入式原型重新整理成笔记。
+目前在凯迪仕做助理 IPC 测试实习生，负责飞利浦智能门锁的视频、功耗、蓝牙和 Wi-Fi 测试。之前在雷鸟创新感知算法部做过 Camera 场景测试、图像问题排查和虹膜分割实验。工作之外继续维护桌面工具，也把早期的人脸考勤和嵌入式原型重新整理成笔记。
 
 [项目目录]({{ '/projects/' | relative_url }})能看到各个原型的当前进度；[文章归档]({{ '/blog/' | relative_url }})里有软件实现、视觉实验和图像调试的详细记录。
 
@@ -27,6 +27,10 @@ permalink: /about/
 ## 实习经历
 
 <div class="about-experience">
+  <article class="about-experience-item">
+    <div class="about-company-head"><a class="company-logo logo-light" href="https://www.kaadas.com/" target="_blank" rel="noreferrer" aria-label="访问凯迪仕官网"><img src="{{ '/assets/images/logo-kaadas.svg' | relative_url }}" alt="Kaadas 凯迪仕文字标识" loading="lazy"></a><div><h3>深圳市凯迪仕智能科技股份有限公司</h3><p>2026.12 — 至今 · 助理 IPC 测试实习生</p></div></div>
+    <p>负责飞利浦智能门锁的视频、功耗、蓝牙和 Wi-Fi 测试，记录并复查测试中遇到的问题。</p>
+  </article>
   <article class="about-experience-item">
     <div class="about-company-head"><a class="company-logo logo-light" href="https://rayneo.cn/" target="_blank" rel="noreferrer" aria-label="访问雷鸟创新官网"><img src="{{ '/assets/images/logo-rayneo.png' | relative_url }}" alt="雷鸟创新 Logo" loading="lazy"></a><div><h3>雷鸟创新（深圳）有限公司</h3><p>2026.08 — 至今 · 感知算法部实习生</p></div></div>
     <p>参与 Camera 场景测试、AE / AWB / AF 效果验证、图像问题定位和回归；参与虹膜图像整理、预处理、训练与效果检查。</p>

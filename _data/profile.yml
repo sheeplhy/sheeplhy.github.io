@@ -38,6 +38,13 @@ projects:
     status: 技术笔记 · 持续补充
     link: /posts/qualcomm-isp-learning-notes/
 experience:
+  - company: 深圳市凯迪仕智能科技股份有限公司
+    role: 助理 IPC 测试实习生
+    date: 2026.12 — 至今
+    logo: /assets/images/logo-kaadas.svg
+    logo_class: logo-light
+    url: https://www.kaadas.com/
+    highlight: 负责飞利浦智能门锁的视频、功耗、蓝牙和 Wi-Fi 测试与问题记录。
   - company: 雷鸟创新（深圳）有限公司
     role: 感知算法部实习生
     date: 2026.08 — 至今
