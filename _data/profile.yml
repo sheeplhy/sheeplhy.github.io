@@ -6,16 +6,22 @@ projects:
     link: /posts/drivelink-hub-windows-automotive-projection/
   - name: 第一版虹膜分割模型
     tag: Python / DINOv2
+    image: /assets/images/iris-close-crop-accurate.png
+    image_alt: 虹膜分割的原图、掩码和预测效果对照
     text: 整理数据、训练模型，做了 GUI 推理和批量标注。近距离效果较稳，全脸照片仍有虚标。
     status: 第一版 · 继续补困难负样本
     link: /posts/iris-recognition-pipeline/
   - name: 人脸考勤工具
     tag: Python / OpenCV / SQLite
+    image: /assets/images/face-attendance/02-checkin-success.png
+    image_alt: 人脸考勤工具识别并完成打卡的界面截图
     text: 从手填姓名的检测 Demo，改成带 LBPH 身份识别、员工建档和本地数据管理的客户端。
     status: 1.2 · 离线原型
     link: /posts/face-attendance-1-2/
   - name: 明杖智联
     tag: ESP32-S3 / VL53L0X
+    image: /assets/images/smart-cane-retrospective/02-breadboard-prototype.jpg
+    image_alt: 智能辅助杖原型的面包板接线实拍
     text: 完成主控与测距模块的基础联通、阈值实验。整机反馈、封装和道路测试没有做完。
     status: 暂停 · 保留未完成复盘
     link: /posts/esp32-s3-smart-cane/
@@ -24,22 +30,32 @@ projects:
     text: 手机端管理计划，本地 Agent 保存登录态并执行任务。真实账号与 Android 真机流程仍待验收。
     status: 源码预览 · 尚未发布 APK
     link: /posts/spark-keeper-flutter-local-agent/
-  - name: ISP tuning 笔记
-    tag: Camera / 图像调试
-    text: 整理调色样张和仿真对比，记录肤色、饱和度与明暗层次的观察方法和验证缺口。
-    status: 调试记录 · 持续补充
+  - name: Camera 图像调试记录
+    tag: Camera / ISP
+    image: /assets/images/isp-tuning/outdoor-simulation.jpg
+    image_alt: 户外人像同帧仿真改前和改后的对照图
+    text: 整理调色样张和仿真对照，记录肤色、饱和度与明暗层次的观察方法和验证缺口。
+    status: 技术笔记 · 持续补充
     link: /posts/qualcomm-isp-learning-notes/
-
 experience:
   - company: 雷鸟创新（深圳）有限公司
-    role: 感知算法部实习生 · Camera / ISP
+    role: 感知算法部实习生
     date: 2026.08 — 至今
+    logo: /assets/images/logo-rayneo.png
+    logo_class: logo-light
+    url: https://rayneo.cn/
     highlight: 参与 V4 Camera 场景测试、图像问题定位和参数回归，也做虹膜分割训练。
   - company: TCL 实业
     role: 硬件测试组实习生
     date: 2026.07 — 2026.08
+    logo: /assets/images/logo-tcl.svg
+    logo_class: logo-light
+    url: https://www.tcl.com/cn/zh
     highlight: 做显示设备光学、电气与功能测试，记录色偏、闪烁和亮度不均等问题。
   - company: 为升科（上海）科技电子有限公司
     role: 测试工程师 · 车载雷达
     date: 2024.07 — 2024.09
+    logo: /assets/images/logo-cubtek.png
+    logo_class: logo-dark
+    url: https://www.cubtek.com/
     highlight: 参与 T6E 雷达适配 A60 车型的硬件核对、功能测试、程序烧录和问题复现。
