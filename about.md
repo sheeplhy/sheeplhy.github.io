@@ -11,9 +11,9 @@ permalink: /about/
 
 ## 最近在做什么
 
-在雷鸟创新感知算法部实习，参与 V4 Camera 的场景测试、ISP 图像问题定位和参数回归。另外做了一版虹膜分割模型，已经能训练、批量推理和标注，复杂背景下的虚标还需要继续处理。
+在雷鸟创新感知算法部实习，做过 Camera 场景测试、图像问题排查和虹膜分割实验。工作之外继续维护桌面工具，也把早期的人脸考勤和嵌入式原型重新整理成笔记。
 
-[ISP tuning 记录]({{ '/posts/qualcomm-isp-learning-notes/' | relative_url }})里放了样张和仿真对照；[虹膜分割笔记]({{ '/posts/iris-recognition-pipeline/' | relative_url }})里保留了实际预测失败的例子。
+[项目目录]({{ '/projects/' | relative_url }})能看到各个原型的当前进度；[文章归档]({{ '/blog/' | relative_url }})里有软件实现、视觉实验和图像调试的详细记录。
 
 ## 做过的一些东西
 
@@ -26,23 +26,20 @@ permalink: /about/
 
 ## 实习经历
 
-### 雷鸟创新（深圳）有限公司
-
-2026.08 — 至今 · 感知算法部实习生
-
-参与 Camera 场景测试、AE / AWB / AF 效果验证、图像问题定位和回归；参与虹膜图像整理、预处理、训练与效果检查。
-
-### TCL 实业
-
-2026.07 — 2026.08 · 硬件测试组实习生
-
-做显示设备光学、电气、功能和可靠性测试，采集亮度与色彩数据，记录并复测坏点、色偏、闪烁和亮度不均等问题。
-
-### 为升科（上海）科技电子有限公司
-
-2024.07 — 2024.09 · 测试工程师
-
-参与 T6E 雷达适配 A60 车型的测试，做过硬件适配与 BOM 核对、功能记录、程序烧录和 SN 修改，也配合研发复现问题、验证修复。
+<div class="about-experience">
+  <article class="about-experience-item">
+    <div class="about-company-head"><a class="company-logo logo-light" href="https://rayneo.cn/" target="_blank" rel="noreferrer" aria-label="访问雷鸟创新官网"><img src="{{ '/assets/images/logo-rayneo.png' | relative_url }}" alt="雷鸟创新 Logo" loading="lazy"></a><div><h3>雷鸟创新（深圳）有限公司</h3><p>2026.08 — 至今 · 感知算法部实习生</p></div></div>
+    <p>参与 Camera 场景测试、AE / AWB / AF 效果验证、图像问题定位和回归；参与虹膜图像整理、预处理、训练与效果检查。</p>
+  </article>
+  <article class="about-experience-item">
+    <div class="about-company-head"><a class="company-logo logo-light" href="https://www.tcl.com/cn/zh" target="_blank" rel="noreferrer" aria-label="访问 TCL 官网"><img src="{{ '/assets/images/logo-tcl.svg' | relative_url }}" alt="TCL Logo" loading="lazy"></a><div><h3>TCL 实业</h3><p>2026.07 — 2026.08 · 硬件测试组实习生</p></div></div>
+    <p>做显示设备光学、电气、功能和可靠性测试，采集亮度与色彩数据，记录并复测坏点、色偏、闪烁和亮度不均等问题。</p>
+  </article>
+  <article class="about-experience-item">
+    <div class="about-company-head"><a class="company-logo logo-dark" href="https://www.cubtek.com/" target="_blank" rel="noreferrer" aria-label="访问为升科官网"><img src="{{ '/assets/images/logo-cubtek.png' | relative_url }}" alt="为升科 Logo" loading="lazy"></a><div><h3>为升科（上海）科技电子有限公司</h3><p>2024.07 — 2024.09 · 测试工程师</p></div></div>
+    <p>参与 T6E 雷达适配 A60 车型的测试，做过硬件适配与 BOM 核对、功能记录、程序烧录和 SN 修改，也配合研发复现问题、验证修复。</p>
+  </article>
+</div>
 
 ## 联系
 

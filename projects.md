@@ -10,6 +10,8 @@ permalink: /projects/
 <nav class="project-directory" aria-label="项目目录">
 {% for project in site.data.profile.projects %}
   <a class="project-entry" href="{{ project.link | relative_url }}">
+    {% if project.image %}<img class="project-entry-image" src="{{ project.image | relative_url }}" alt="{{ project.image_alt }}" loading="lazy">
+    {% else %}<span class="project-entry-type" aria-hidden="true">{{ project.tag }}</span>{% endif %}
     <span class="project-entry-body">
       <span class="project-entry-meta">{{ project.tag }} · {{ project.status }}</span>
       <strong>{{ project.name }}</strong>
