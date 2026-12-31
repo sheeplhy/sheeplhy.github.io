@@ -28,7 +28,7 @@ permalink: /about/
 
 <div class="about-experience">
   <article class="about-experience-item">
-    <div class="about-company-head"><a class="company-logo logo-light" href="https://www.kaadas.com/" target="_blank" rel="noreferrer" aria-label="访问凯迪仕官网"><img src="{{ '/assets/images/logo-kaadas.svg' | relative_url }}" alt="Kaadas 凯迪仕文字标识" loading="lazy"></a><div><h3>深圳市凯迪仕智能科技股份有限公司</h3><p>2026.12 — 至今 · 助理 IPC 测试实习生</p></div></div>
+    <div class="about-company-head"><a class="company-logo logo-light" href="https://www.kaadas.com/" target="_blank" rel="noreferrer" aria-label="访问凯迪仕官网"><img src="{{ '/assets/images/logo-kaadas.png' | relative_url }}" alt="Kaadas 凯迪仕官网 Logo" loading="lazy"></a><div><h3>深圳市凯迪仕智能科技股份有限公司</h3><p>2026.12 — 至今 · 助理 IPC 测试实习生</p></div></div>
     <p>负责飞利浦智能门锁的视频、功耗、蓝牙和 Wi-Fi 测试，记录并复查测试中遇到的问题。</p>
   </article>
   <article class="about-experience-item">

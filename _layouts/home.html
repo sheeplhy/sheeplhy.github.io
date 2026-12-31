@@ -5,19 +5,19 @@ layout: default
 <div class="home shell">
   <section class="home-intro" id="about">
     <div class="intro-copy">
-      <p class="eyebrow">刘飞扬 / Faylen Liu</p>
-      <h1>你好，我是刘飞扬。<br>做软件，也喜欢把东西接到真实设备上。</h1>
-      <p class="intro-lead">从桌面和手机端工具、视觉模型到嵌入式原型，这里记录我做过的项目、实习里的测试方法，以及遇到问题时怎么排查。</p>
+      <p class="eyebrow">FAYLEN LIU <span aria-hidden="true">/</span> SOFTWARE · CAMERA · DEVICES</p>
+      <h1>你好，我是刘飞扬。<br>写软件，也动手调设备。</h1>
+      <p class="intro-lead">这里放我的桌面工具、视觉实验和嵌入式原型。做成了什么、哪里卡住、后来怎么改，都写下来。</p>
       <div class="intro-links"><a class="button intro-primary" href="{{ '/projects/' | relative_url }}">看项目</a><a href="{{ '/about/' | relative_url }}">关于我</a><a href="https://github.com/sheeplhy" target="_blank" rel="noreferrer">GitHub</a></div>
     </div>
-    <div class="intro-visual" aria-label="个人照片和项目实拍">
-      <figure class="intro-photo"><img src="{{ '/assets/images/faylen-liu-about.jpg' | relative_url }}" alt="刘飞扬的生活照" width="412" height="560"><figcaption>刘飞扬 · 深圳</figcaption></figure>
-      <a class="intro-project-photo" href="{{ '/posts/esp32-s3-smart-cane/' | relative_url }}"><img src="{{ '/assets/images/smart-cane-retrospective/02-breadboard-prototype.jpg' | relative_url }}" alt="智能辅助杖原型的面包板接线" width="196" height="170" loading="lazy"><span>项目实拍 · 智能辅助杖原型</span></a>
-    </div>
+    <figure class="intro-visual">
+      <img src="{{ '/assets/images/faylen-liu-about.jpg' | relative_url }}" alt="刘飞扬的生活照" width="412" height="560">
+      <figcaption><span>01 / ABOUT</span><span>刘飞扬 · 深圳</span></figcaption>
+    </figure>
   </section>
   <section class="home-section">
     <div class="section-heading"><h2>项目与实践</h2><a class="text-link" href="{{ '/projects/' | relative_url }}">项目目录</a></div>
-    <p class="section-intro">做过的小工具和原型，有结果图，也有尚未解决的问题。</p>
+    <p class="section-intro">做过的小工具和原型。能放截图的，尽量放实际画面。</p>
     <div class="project-grid">{% for project in profile.projects limit: 4 %}
       <a class="project-card" href="{{ project.link | relative_url }}">
         {% if project.image %}<img class="project-card-image" src="{{ project.image | relative_url }}" alt="{{ project.image_alt }}" loading="lazy">

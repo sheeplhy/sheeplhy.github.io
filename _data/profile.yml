@@ -1,47 +1,49 @@
 projects:
   - name: DriveLink Hub
     tag: .NET 8 / WPF
-    text: 用 Windows 桌面程序组织 Android Auto DHU 和 AirPlay 的连接、断开与外部进程管理。
+    image: /assets/images/drivelink-hub-app-preview.png
+    image_alt: DriveLink Hub 的 WPF 驾驶座舱界面截图
+    text: WPF 界面已做出来；连接时由 DHU 和 UxPlay 分别接管 Android Auto 与 AirPlay。
     status: 互联原型 · 仍需多设备实测
     link: /posts/drivelink-hub-windows-automotive-projection/
   - name: 第一版虹膜分割模型
     tag: Python / DINOv2
     image: /assets/images/iris-close-crop-accurate.png
     image_alt: 虹膜分割的原图、掩码和预测效果对照
-    text: 整理数据、训练模型，做了 GUI 推理和批量标注。近距离效果较稳，全脸照片仍有虚标。
+    text: 近距离眼图分割较稳；全脸照里虹膜太小，仍会把背景纹理认错。
     status: 第一版 · 继续补困难负样本
     link: /posts/iris-recognition-pipeline/
   - name: 人脸考勤工具
     tag: Python / OpenCV / SQLite
     image: /assets/images/face-attendance/02-checkin-success.png
     image_alt: 人脸考勤工具识别并完成打卡的界面截图
-    text: 从手填姓名的检测 Demo，改成带 LBPH 身份识别、员工建档和本地数据管理的客户端。
+    text: 初版只能框出人脸，1.2 加入了 LBPH 身份识别、员工建档和 SQLite。
     status: 1.2 · 离线原型
     link: /posts/face-attendance-1-2/
   - name: 明杖智联
     tag: ESP32-S3 / VL53L0X
     image: /assets/images/smart-cane-retrospective/02-breadboard-prototype.jpg
     image_alt: 智能辅助杖原型的面包板接线实拍
-    text: 完成主控与测距模块的基础联通、阈值实验。整机反馈、封装和道路测试没有做完。
+    text: 面包板接通 ESP32-S3 和测距模块，调过阈值；整机还没装起来。
     status: 暂停 · 保留未完成复盘
     link: /posts/esp32-s3-smart-cane/
   - name: 火花管家
     tag: Flutter / Python
-    text: 手机端管理计划，本地 Agent 保存登录态并执行任务。真实账号与 Android 真机流程仍待验收。
+    text: 手机端排计划，电脑上的 Agent 执行。真实账号和 Android 真机流程还没跑通。
     status: 源码预览 · 尚未发布 APK
     link: /posts/spark-keeper-flutter-local-agent/
   - name: Camera 图像调试记录
     tag: Camera / ISP
     image: /assets/images/isp-tuning/outdoor-simulation.jpg
     image_alt: 户外人像同帧仿真改前和改后的对照图
-    text: 整理调色样张和仿真对照，记录肤色、饱和度与明暗层次的观察方法和验证缺口。
+    text: 对着户外、室内和夜景截图，复查调色调、降饱和后人脸与背景的变化。
     status: 技术笔记 · 持续补充
     link: /posts/qualcomm-isp-learning-notes/
 experience:
   - company: 深圳市凯迪仕智能科技股份有限公司
     role: 助理 IPC 测试实习生
     date: 2026.12 — 至今
-    logo: /assets/images/logo-kaadas.svg
+    logo: /assets/images/logo-kaadas.png
     logo_class: logo-light
     url: https://www.kaadas.com/
     highlight: 负责飞利浦智能门锁的视频、功耗、蓝牙和 Wi-Fi 测试与问题记录。
